@@ -1,0 +1,193 @@
+    .head{
+        display: flex;
+        flex-direction: row;
+        height: 30px;
+        justify-content: space-between;
+        align-items: center;
+        
+    }
+    .head{          
+        height: 32px;
+        position: fixed;
+        background-color: white;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+    }
+
+    .left-header{
+        
+        width: 80px;
+        margin-right: 27px;
+        display: flex;
+    }
+
+    .hamburg-icon{
+        height: 13px;
+        margin-left: 13px;
+        margin-right: 13px;
+    }
+
+    .yt-logo{
+        height: 12px;
+        
+    }
+    
+    .middle-header{
+        display: flex;
+        max-width: 250px;
+        flex: 1;
+    }
+    .search-bar{
+        height: 16px;
+        width: 0;
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 1.5px;
+        border-color: rgb(197, 194, 194);
+        box-shadow:inset 0 0 0.3px rgba(0, 0, 0, 0.3);
+        padding-left: 5px;
+        flex: 1;
+        align-items: center;
+        outline: none;
+    }
+    
+
+    .search-button{
+        height: 20px;
+        cursor: pointer;
+        width: 35px;
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 1px;
+        border-color: rgb(197, 194, 194);
+        margin-left: -2px;
+        margin-right: 7px;
+        background-color: rgb(244, 243, 243);
+
+        position: relative;
+    }
+
+    .search-icon{
+        height: 12px;
+        margin-top: 2px;
+    }
+
+    .voice-button{
+        height: 20px;
+        width: 20px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        border: none;
+    }
+
+    .voice-icon{
+        height: 12px;
+        padding-top: 3px;
+    }
+
+    .search-bar::placeholder{
+        font-family: Roboto, arial;
+        font-size: 8px;
+    }
+
+    
+
+    .right-header{
+        
+        width: 110px;
+        margin-left: 20px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        flex-shrink: 0;
+        flex: 1 1 1 1;
+    }
+
+    .video-upload-icon,
+    .youtube-point-icon,
+    .notification-icon{
+        height: 14px;
+        margin-right: 9px;;
+    }
+
+    .notifications-container{
+        position: relative;
+       
+    }
+    .notifications-count{
+        font-family: Roboto, arial;
+        font-size: 6px;
+        padding: 0.6px 2.5px;
+        border-radius: 7px;
+        position: absolute;
+        background-color: rgb(202, 3, 3);
+        color: white;
+        top: 5.8px;
+        right: 48px;
+    }
+
+    .youtube-profile{
+        width: 17px;
+        border-radius: 8px;
+        margin-left: 3px;
+    }
+
+    .head img{
+        cursor: pointer;
+    }
+
+    /* TOOLTIPS */
+
+    .search-button,
+    .vice-button,
+    .create-icon,
+    .youtube-app-icon,
+    .notify-container{
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .search-button .tooltip,
+    .voice-button .tooltip,
+    .create-icon .tooltip,
+    .youtube-app-icon .tooltip{
+        font-size: 8px;
+        color: white;
+        background-color: grey;
+        padding: 2px 2px;
+        border-radius: 1.5px;
+        position: absolute;
+        bottom: -25px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.14s;
+        white-space: nowrap;
+    }
+
+    .notify .tooltip{
+         font-size: 8px;
+        color: white;
+        background-color: grey;
+        padding: 2px 2px;
+        border-radius: 1.5px;
+        position: absolute;
+        bottom: -19px;
+        left: 789px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.14s;
+        white-space: nowrap;
+    }
+
+    .search-button:hover .tooltip,
+    .voice-button:hover .tooltip,
+    .create-icon:hover .tooltip,
+    .youtube-app-icon:hover .tooltip,
+    .notify:hover .tooltip{
+        opacity: 1;
+    }
